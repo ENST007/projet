@@ -1,9 +1,10 @@
 <?php
+
 // Routes admin produits
 use App\Http\Controllers\ProduitController;
 
 Route::middleware('auth')->group(function () {
-    Route::get('/dashboard/produits', [ProduitController::class, 'index'])->name('dashboard.produits');
+    Route::get('/dashboard/produits', [ProduitController::class, 'index'])->name('produits.index');
     Route::get('/dashboard/produits/create', [ProduitController::class, 'create'])->name('produits.create');
     Route::post('/dashboard/produits', [ProduitController::class, 'store'])->name('produits.store');
     Route::get('/dashboard/produits/{produit}/edit', [ProduitController::class, 'edit'])->name('produits.edit');
@@ -101,3 +102,7 @@ Route::get('/panier/ajouter/{id}', [PanierController::class, 'ajouter'])->name('
 Route::post('/panier/mettreAJour/{id}', [PanierController::class, 'mettreAJour'])->name('panier.mettreAJour');
 Route::get('/panier/supprimer/{id}', [PanierController::class, 'supprimer'])->name('panier.supprimer');
 Route::get('/panier/vider', [PanierController::class, 'vider'])->name('panier.vider');
+
+// ...existing code...
+use App\Http\Controllers\CommandeController;
+Route::post('/commande/valider', [CommandeController::class, 'valider'])->name('commande.valider');

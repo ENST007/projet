@@ -26,9 +26,16 @@ class ProduitController extends Controller
             'nom' => 'required|string|max:255',
             'description' => 'nullable|string',
             'prix' => 'required|numeric',
+            'image' => 'nullable|image|mimes:jpeg,png,jpg,gif,svg|max:2048',
         ]);
 
-        Produit::create($request->all());
+        $data = $request->all();
+
+        if ($request->hasFile('image')) {
+            $data['image'] = $request->file('image')->store('produits', 'public');
+        }
+
+        Produit::create($data);
 
         return redirect()->route('produits.index')
                          ->with('success', 'Produit créé avec succès.');
@@ -74,7 +81,7 @@ class ProduitController extends Controller
 
     $produit->save();
 
-    return redirect()->route('dashboard.produits')
+    return redirect()->route('produits.index')
         ->with('success', 'Produit modifié avec succès.');
 }
 

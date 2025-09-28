@@ -46,7 +46,7 @@
                             <div class="card-body text-center">
                                 <h5 class="card-title">Produits</h5>
                                 <p class="card-text">Gérer les stocks et les articles.</p>
-                                <a href="{{ route('dashboard.produits') }}" class="btn btn-primary">Voir</a>
+                                <a href="{{ route('produits.index') }}" class="btn btn-primary">Voir</a>
                             </div>
                         </div>
                     </div>

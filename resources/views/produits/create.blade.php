@@ -26,7 +26,7 @@
             @error('image')<div class="invalid-feedback">{{ $message }}</div>@enderror
         </div>
         <button type="submit" class="btn btn-success">Enregistrer</button>
-    <a href="{{ route('dashboard.produits') }}" class="btn btn-secondary">Annuler</a>
+    <a href="{{ route('produits.index') }}" class="btn btn-secondary">Annuler</a>
     </form>
 </div>
 @endsection
