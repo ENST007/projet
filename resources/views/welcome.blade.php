@@ -81,7 +81,7 @@
         <div class="video-content">
           <h1>Bienvenue sur M. Solde</h1>
           <p>Produits électroniques de qualité à prix réduit</p>
-          <a href="{{ route('inscription') }}" class="btn btn-danger">Voir nos offres</a>
+          <a href="{{ route('inscription') }}" class="btn btn-danger">Voir nos offres !</a>
         </div>
     </div>
   </section>
