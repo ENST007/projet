@@ -98,8 +98,8 @@
                 Total : <span class="text-success fw-bold">{{ number_format($total, 0, ',', ' ') }} FCFA</span>
               </h4>
               <div class="d-flex gap-2">
-                <a href="{{ route('panier.vider') }}" class="btn btn-outline-warning shadow-sm">
-                  <i class="bi bi-x-circle"></i> Vider le panier
+                <a href="{{ route('panier.vider') }}" >
+                  <div class= "btn btn-outline-danger"> Vider le panier</div>
                 </a>
                 <form action="{{ route('commande.valider') }}" method="POST" style="display:inline-block">
                   @csrf
@@ -119,5 +119,9 @@
 
 <!-- Bootstrap JS -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="https://cdn.botpress.cloud/webchat/v3.3/inject.js"></script>
+<script src="https://files.bpcontent.cloud/2025/09/29/16/20250929164251-A2GCAHBL.js" defer></script>
+    
 </body>
 </html>
